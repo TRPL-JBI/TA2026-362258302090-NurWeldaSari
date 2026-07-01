@@ -38,10 +38,10 @@ Melalui sistem ini, penyewa dapat melakukan reservasi secara online, sedangkan a
 ═══════════════════════════════════════════════
                         │
                         ▼
-             Kelola Stok Produk / Tambah Paket 
+          Mengajukan Permintaan Alat ke Pusat
                         │
                         ▼
-      (Opsional) Mengajukan Permintaan Alat ke Pusat
+          Kelola Produk Cabang / Tambah Paket 
                         │
                         ▼
 ═══════════════════════════════════════════════
@@ -164,6 +164,14 @@ DB_USERNAME=root
 DB_PASSWORD=
 ```
 
+```env
+SESSION_DRIVER=file
+```
+Integrasi Whats'App
+```env
+FONTE_TOKEN=WMkbYQWPcYKWKWhxoZTR
+FONTE_URL=https://api.fonnte.com/send
+```
 Jalankan migrasi
 
 ```bash
@@ -187,14 +195,5 @@ Akses aplikasi melalui
 ```
 http://127.0.0.1:8000
 ```
-
----
-## 👩‍💻 Pengembang
-
-**Nur Welda Sari**
-
-Program Studi D4 Teknologi Rekayasa Perangkat Lunak
-
-Politeknik Negeri Banyuwangi
 
 ---
